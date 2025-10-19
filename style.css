@@ -1,0 +1,33 @@
+ * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        padding: 10px;
+      }
+      .box-1,
+      .box-2 {
+        width: 500px;
+        height: 500px;
+        border: 1px solid black;
+        margin-bottom: 20px;
+      }
+
+      /* Task 1: Full background image */
+     
+      .box-1 {
+        background-image: url("https://images.pexels.com/photos/577585/pexels-photo-577585.jpeg");
+        background-size: cover; /* cover entire box */
+        background-repeat: no-repeat; /* do not repeat */
+        background-position: center; /* center the image */
+      }
+
+      /* Task 2: Small image top-right */
+     
+      .box-2 {
+        background-image: url("https://images.pexels.com/photos/577585/pexels-photo-577585.jpeg");
+        background-size: 100px 100px; /* fixed image size */
+        background-repeat: no-repeat; /* no repeat */
+        background-position: top right; /* top-right corner */
+      }
